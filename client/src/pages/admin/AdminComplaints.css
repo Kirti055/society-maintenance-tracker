@@ -1,0 +1,624 @@
+.admin-complaints-page {
+    min-height: 100vh;
+
+    background: #f4f7f8;
+}
+
+
+.admin-complaints-main {
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    padding: 40px 25px 60px;
+}
+
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.admin-complaints-header {
+    margin-bottom: 28px;
+}
+
+
+.admin-back-button {
+    display: block;
+
+    margin-bottom: 20px;
+
+    padding: 0;
+
+    border: none;
+
+    background: none;
+
+    color: #0d9488;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.admin-back-button:hover {
+    text-decoration: underline;
+}
+
+
+.admin-page-label {
+    margin: 0 0 7px;
+
+    color: #0d9488;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.8px;
+}
+
+
+.admin-complaints-header h1 {
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+.admin-complaints-header > div > p:last-child {
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+/* ============================================
+   ERROR
+   ============================================ */
+
+.admin-complaints-error {
+    margin-bottom: 20px;
+
+    padding: 12px 15px;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 8px;
+
+    background: #fef2f2;
+
+    color: #b91c1c;
+
+    font-size: 13px;
+}
+
+
+/* ============================================
+   FILTERS
+   ============================================ */
+
+.filters-card {
+    margin-bottom: 20px;
+
+    padding: 22px 25px;
+
+    background: white;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px
+        rgba(15, 23, 42, 0.04);
+}
+
+
+.filters-header {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+
+.filters-header h2 {
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.filters-header p {
+    margin-top: 4px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+.reset-filters {
+    border: none;
+
+    background: none;
+
+    color: #0d9488;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.reset-filters:hover {
+    text-decoration: underline;
+}
+
+
+.filters-grid {
+    display: grid;
+
+    grid-template-columns:
+        1.3fr
+        1fr
+        1fr
+        1fr
+        1fr;
+
+    gap: 12px;
+}
+
+
+.filter-field label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #475569;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+.filter-field input,
+.filter-field select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 10px 11px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 7px;
+
+    outline: none;
+
+    background: white;
+
+    color: #334155;
+
+    font-family: inherit;
+
+    font-size: 12px;
+}
+
+
+.filter-field input:focus,
+.filter-field select:focus {
+    border-color: #0d9488;
+
+    box-shadow:
+        0 0 0 2px
+        rgba(13, 148, 136, 0.1);
+}
+
+
+/* ============================================
+   RESULTS
+   ============================================ */
+
+.admin-results-card {
+    overflow: hidden;
+
+    background: white;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px
+        rgba(15, 23, 42, 0.04);
+}
+
+
+.results-header {
+    padding: 20px 25px;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.results-header h2 {
+    display: inline;
+
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+.results-header span {
+    margin-left: 10px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+/* ============================================
+   TABLE
+   ============================================ */
+
+.complaints-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.complaints-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 950px;
+}
+
+
+.complaints-table th {
+    padding: 12px 18px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    background: #f8fafc;
+
+    color: #64748b;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    text-align: left;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.4px;
+}
+
+
+.complaints-table td {
+    padding: 17px 18px;
+
+    border-bottom: 1px solid #f1f5f9;
+
+    vertical-align: middle;
+}
+
+
+.complaints-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+
+.complaints-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ============================================
+   COMPLAINT CELL
+   ============================================ */
+
+.table-complaint {
+    min-width: 220px;
+
+    max-width: 320px;
+}
+
+
+.table-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+}
+
+
+.table-title strong {
+    color: #0f172a;
+
+    font-size: 13px;
+}
+
+
+.table-title span {
+    color: #94a3b8;
+
+    font-size: 10px;
+}
+
+
+.table-complaint p {
+    margin-top: 5px;
+
+    overflow: hidden;
+
+    color: #64748b;
+
+    font-size: 11px;
+
+    line-height: 1.5;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+.table-complaint small {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #0d9488;
+
+    font-size: 10px;
+}
+
+
+/* ============================================
+   RESIDENT
+   ============================================ */
+
+.resident-cell strong {
+    display: block;
+
+    color: #334155;
+
+    font-size: 12px;
+}
+
+
+.resident-cell span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #94a3b8;
+
+    font-size: 10px;
+}
+
+
+/* ============================================
+   DATE
+   ============================================ */
+
+.date-cell {
+    color: #64748b;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+}
+
+
+/* ============================================
+   STATUS
+   ============================================ */
+
+.table-status {
+    display: inline-block;
+
+    padding: 6px 9px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+.status-open {
+    background: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.status-in_progress {
+    background: #e0e7ff;
+
+    color: #4338ca;
+}
+
+
+.status-resolved {
+    background: #dcfce7;
+
+    color: #166534;
+}
+
+
+/* ============================================
+   PRIORITY
+   ============================================ */
+
+.priority-select {
+    min-width: 95px;
+
+    padding: 6px 8px;
+
+    border: 1px solid transparent;
+
+    border-radius: 20px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.priority-select:disabled {
+    opacity: 0.6;
+
+    cursor: wait;
+}
+
+
+.priority-select.priority-high {
+    background: #fee2e2;
+
+    color: #b91c1c;
+}
+
+
+.priority-select.priority-medium {
+    background: #fef3c7;
+
+    color: #92400e;
+}
+
+
+.priority-select.priority-low {
+    background: #f1f5f9;
+
+    color: #475569;
+}
+
+
+/* ============================================
+   MANAGE BUTTON
+   ============================================ */
+
+.manage-button {
+    padding: 7px 11px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 6px;
+
+    background: white;
+
+    color: #334155;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+
+.manage-button:hover {
+    border-color: #0d9488;
+
+    color: #0d9488;
+}
+
+
+/* ============================================
+   STATES
+   ============================================ */
+
+.admin-results-state {
+    padding: 65px 20px;
+
+    text-align: center;
+}
+
+
+.admin-results-state h3 {
+    margin: 0;
+
+    color: #334155;
+
+    font-size: 16px;
+}
+
+
+.admin-results-state p {
+    margin-top: 6px;
+
+    color: #94a3b8;
+
+    font-size: 12px;
+}
+
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 900px) {
+
+    .filters-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .admin-complaints-main {
+        padding:
+            30px 15px 45px;
+    }
+
+
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .filters-header {
+        align-items: flex-start;
+
+        gap: 15px;
+    }
+
+}

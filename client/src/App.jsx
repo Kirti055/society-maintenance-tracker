@@ -28,6 +28,15 @@ import NoticeBoard
 import AdminDashboard
     from "./pages/admin/AdminDashboard";
 
+import AdminComplaints
+    from "./pages/admin/AdminComplaints";
+
+import AdminComplaintDetails
+    from "./pages/admin/AdminComplaintDetails";
+
+import AdminNotices
+    from "./pages/admin/AdminNotices";
+
 import "./App.css";
 
 
@@ -158,6 +167,45 @@ function App() {
                             ]}
                         >
                             <AdminDashboard />
+                        </ProtectedRoute>
+                    }
+                />
+
+                <Route
+                    path="/admin/complaints"
+                    element={
+                        <ProtectedRoute
+                            allowedRoles={[
+                                "admin"
+                            ]}
+                        >
+                            <AdminComplaints />
+                        </ProtectedRoute>
+                    }
+                />
+
+                <Route
+                    path="/admin/complaints/:id"
+                    element={
+                        <ProtectedRoute
+                            allowedRoles={[
+                                "admin"
+                            ]}
+                        >
+                            <AdminComplaintDetails />
+                        </ProtectedRoute>
+                    }
+                />
+
+                <Route
+                    path="/admin/notices"
+                    element={
+                        <ProtectedRoute
+                            allowedRoles={[
+                                "admin"
+                            ]}
+                        >
+                            <AdminNotices />
                         </ProtectedRoute>
                     }
                 />

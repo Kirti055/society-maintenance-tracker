@@ -1,0 +1,470 @@
+.my-complaints-page {
+    min-height: 100vh;
+    background: #f4f7f8;
+}
+
+
+.my-complaints-main {
+    width: 100%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 40px 25px 60px;
+}
+
+
+/* ============================================
+   HEADER
+   ============================================ */
+
+.complaints-page-header {
+    display: flex;
+
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 28px;
+}
+
+
+.back-button {
+    display: block;
+
+    border: none;
+
+    padding: 0;
+    margin-bottom: 20px;
+
+    background: none;
+
+    color: #0d9488;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+
+.page-label {
+    margin: 0 0 7px;
+
+    color: #0d9488;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.8px;
+}
+
+
+.complaints-page-header h1 {
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+.complaints-page-header > div > p:last-child {
+    margin-top: 8px;
+
+    color: #64748b;
+
+    font-size: 14px;
+}
+
+
+.new-complaint-button {
+    flex-shrink: 0;
+
+    border: none;
+
+    border-radius: 8px;
+
+    padding: 12px 18px;
+
+    background: #0d9488;
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.new-complaint-button:hover {
+    background: #0f766e;
+}
+
+
+/* ============================================
+   ERROR
+   ============================================ */
+
+.complaints-error {
+    margin-bottom: 20px;
+
+    padding: 12px 15px;
+
+    border: 1px solid #fecaca;
+
+    border-radius: 8px;
+
+    background: #fef2f2;
+
+    color: #b91c1c;
+
+    font-size: 13px;
+}
+
+
+/* ============================================
+   COMPLAINTS CONTAINER
+   ============================================ */
+
+.complaints-card {
+    overflow: hidden;
+
+    background: white;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 4px 12px
+        rgba(15, 23, 42, 0.04);
+}
+
+
+.complaints-list {
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+/* ============================================
+   COMPLAINT CARD
+   ============================================ */
+
+.complaint-card {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 22px 25px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    cursor: pointer;
+
+    transition:
+        background 0.15s,
+        transform 0.15s;
+}
+
+
+.complaint-card:last-child {
+    border-bottom: none;
+}
+
+
+.complaint-card:hover {
+    background: #f8fafc;
+}
+
+
+.complaint-card-main {
+    min-width: 0;
+
+    flex: 1;
+}
+
+
+.complaint-title-row {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+
+.complaint-title-row h2 {
+    margin: 0;
+
+    color: #0f172a;
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+
+.complaint-description {
+    margin-top: 8px;
+
+    max-width: 750px;
+
+    overflow: hidden;
+
+    color: #64748b;
+
+    font-size: 13px;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+/* ============================================
+   STATUS
+   ============================================ */
+
+.status-badge {
+    flex-shrink: 0;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.status-open {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+
+.status-in_progress {
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+
+.status-resolved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+
+/* ============================================
+   META
+   ============================================ */
+
+.complaint-meta {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    margin-top: 12px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+}
+
+
+.complaint-meta strong {
+    font-weight: 700;
+}
+
+
+.priority-high {
+    color: #dc2626;
+}
+
+
+.priority-medium {
+    color: #d97706;
+}
+
+
+.priority-low {
+    color: #64748b;
+}
+
+
+/* ============================================
+   RIGHT SIDE
+   ============================================ */
+
+.complaint-card-right {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.overdue-badge {
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    background: #fee2e2;
+
+    color: #b91c1c;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+
+.arrow {
+    color: #94a3b8;
+
+    font-size: 18px;
+}
+
+
+/* ============================================
+   EMPTY / LOADING
+   ============================================ */
+
+.complaints-state {
+    padding: 70px 25px;
+
+    text-align: center;
+
+    color: #64748b;
+}
+
+
+.complaints-state .empty-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 15px;
+
+    border-radius: 50%;
+
+    background: #f1f5f9;
+
+    color: #64748b;
+
+    font-weight: 700;
+}
+
+
+.complaints-state h2 {
+    margin: 0;
+
+    color: #334155;
+
+    font-size: 18px;
+}
+
+
+.complaints-state p {
+    margin-top: 7px;
+
+    font-size: 13px;
+}
+
+
+.complaints-state button {
+    margin-top: 18px;
+
+    padding: 10px 15px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #0d9488;
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 700px) {
+
+    .my-complaints-main {
+        padding:
+            30px 15px 45px;
+    }
+
+
+    .complaints-page-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .new-complaint-button {
+        width: 100%;
+    }
+
+
+    .complaint-card {
+        align-items: flex-start;
+
+        padding: 20px 18px;
+    }
+
+
+    .complaint-title-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 7px;
+    }
+
+
+    .complaint-description {
+        white-space: normal;
+    }
+
+
+    .complaint-card-right {
+        flex-direction: column;
+    }
+
+
+    .arrow {
+        display: none;
+    }
+
+}

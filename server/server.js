@@ -6,6 +6,10 @@ const pool = require("./config/db");
 const authRoutes = require("./routes/authRoutes");
 const testRoutes = require("./routes/testRoutes");
 const complaintRoutes = require("./routes/complaintRoutes");
+const adminComplaintRoutes = require("./routes/adminComplaintRoutes");
+const noticeRoutes = require("./routes/noticeRoutes");
+const adminNoticeRoutes = require("./routes/adminNoticeRoutes");
+const dashboardRoutes = require("./routes/dashboardRoutes");
 
 const app = express();
 
@@ -15,6 +19,10 @@ app.use(express.json());
 app.use("/api/auth", authRoutes);
 app.use("/api/test", testRoutes);
 app.use("/api/complaints", complaintRoutes);
+app.use("/api/admin", adminComplaintRoutes);
+app.use("/api/notices", noticeRoutes);
+app.use("/api/admin/notices", adminNoticeRoutes);
+app.use("/api/admin/dashboard", dashboardRoutes);
 
 app.get("/", (req, res) => {
     res.json({

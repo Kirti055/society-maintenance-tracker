@@ -11,19 +11,30 @@ const {
     authorizeRoles
 } = require("../middleware/authMiddleware");
 
+const upload = require("../middleware/uploadMiddleware");
+
 const router = express.Router();
 
 
-// Create complaint
+// ============================================
+// CREATE COMPLAINT
+// ============================================
+// Optional photo upload
+// Field name: photo
+
 router.post(
     "/",
     authenticateToken,
     authorizeRoles("resident"),
+    upload.single("photo"),
     createComplaint
 );
 
 
-// View resident's own complaints
+// ============================================
+// VIEW RESIDENT'S OWN COMPLAINTS
+// ============================================
+
 router.get(
     "/",
     authenticateToken,
@@ -32,7 +43,10 @@ router.get(
 );
 
 
-// View complaint details + history
+// ============================================
+// VIEW COMPLAINT DETAILS + HISTORY
+// ============================================
+
 router.get(
     "/:id",
     authenticateToken,

@@ -4,7 +4,7 @@ A full-stack web application for managing society maintenance complaints and not
 
 ## Live Demo
 
-- Frontend: https://society-maintenance-tracker-ns0mbn9px-kirti13.vercel.app/
+- Frontend: https://society-maintenance-tracker-taupe.vercel.app/login
 - Backend API: https://society-maintenance-tracker-lmwr.onrender.com/
 
 ## Features
